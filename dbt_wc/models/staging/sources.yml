@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: wc2026_raw
+    schema: wc2026_raw
+    description: "Raw World Cup 2026 data from football-data.org"
+    tables:
+      - name: matches
+        description: "All 104 World Cup matches"
+      - name: teams
+        description: "All 48 participating teams"
+      - name: standings
+        description: "Group stage standings"
+      - name: scorers
+        description: "Top scorers leaderboard"

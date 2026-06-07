@@ -1,4 +1,4 @@
-# World Cup 2026 — Live Analytics Pipeline 🏆
+# World Cup 2026 — Live Analytics Pipeline
 
 A real-time end-to-end data engineering project tracking the FIFA World Cup 2026
 live as it happens. Built with a modern data stack: Prefect orchestration,

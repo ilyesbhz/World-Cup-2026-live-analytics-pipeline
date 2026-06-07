@@ -1,0 +1,73 @@
+# ── Credentials ───────────────────────────────────────────────
+.env
+*.env
+.env.*
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# ── dbt ───────────────────────────────────────────────────────
+dbt_wc/target/
+dbt_wc/dbt_packages/
+dbt_wc/logs/
+dbt_wc/.user.yml
+
+# ── Prefect ───────────────────────────────────────────────────
+.prefect/
+prefect.db
+
+# ── Power BI ──────────────────────────────────────────────────
+# Uncomment if you don't want to commit the .pbix file
+# dashboards/*.pbix
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Data files ────────────────────────────────────────────────
+*.csv
+*.json
+*.parquet
+data/
+
+# ── Build artifacts ───────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/

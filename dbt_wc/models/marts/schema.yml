@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: mart_group_standings
+    description: "Group standings with team details and qualification status"
+    
+
+  - name: mart_matches
+    description: "All matches with derived metrics"
+    
+
+  - name: mart_tournament_stats
+    description: "Aggregated tournament statistics — one row per run"
